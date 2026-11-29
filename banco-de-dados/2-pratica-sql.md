@@ -1,8 +1,8 @@
 # 💻 Prática de SQL: Comandos SQL no MySQL
 
-**Instituição:** Instituto Federal Catarinense (IFC) — Campus Ibirama
-**Disciplina:** Banco de Dados
-**Professor:** Prof. Msc. Rodrigo Azevedo
+**Instituição:** Instituto Federal Catarinense (IFC) — Campus Ibirama  
+**Disciplina:** Banco de Dados  
+**Professor:** Prof. Msc. Rodrigo Azevedo  
 **Ambiente:** MySQL 8.0+ / MariaDB (SQL Online — aba **MySQL** ou MySQL Workbench)
 
 ---
