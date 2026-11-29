@@ -130,4 +130,4 @@ INSERT INTO emprestimos (id_emprestimo, id_leitor, id_livro, data_retirada, data
 ---
 
 ## 📤 Instruções de Entrega
-* Clique <a href="https://script.google.com/a/macros/ifc.edu.br/s/AKfycbxLFuA6x7ehdiMch6umT6w6bB9gBnuRvd1R3ugGCL_uOQBFz39_kMHgIGEm5Ce5Rooq/exec">aqui</a> para realizar o envio da atividade
+* Salve todos os comandos SQL resolvidos em um arquivo chamado `resolucao_mysql_seu_nome.sql` e envie no **SIGAA**.
